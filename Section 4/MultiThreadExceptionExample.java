@@ -2,9 +2,6 @@
  *
  * @author Salah
  */
-// اسم الملف: MultiThreadExceptionExample.java
-
-// [cite: 12]
 class Worker extends Thread {
     public void run() {
         try {
